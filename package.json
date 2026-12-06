@@ -1,0 +1,12 @@
+{
+  "name": "docvalueguard",
+  "version": "1.0.0",
+  "description": "Verify documented Markdown values against JSON configuration.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "bin": {"docvalueguard": "./src/cli.js"},
+  "scripts": {"test": "node --test", "check": "node src/cli.js ."},
+  "repository": {"type": "git", "url": "https://github.com/skysheri/DocValueGuard.git"}
+}

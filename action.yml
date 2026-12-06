@@ -1,0 +1,19 @@
+name: DocValueGuard
+description: >-
+  Check Markdown values against JSON configuration without exposing source values.
+branding:
+  icon: book-open
+  color: purple
+inputs:
+  root:
+    description: Directory to scan
+    default: '.'
+    required: false
+runs:
+  using: composite
+  steps:
+    - name: Verify documented values
+      shell: bash
+      env:
+        DOCVALUE_ROOT: ${{ inputs.root }}
+      run: node "$GITHUB_ACTION_PATH/src/cli.js" "$DOCVALUE_ROOT" --format github

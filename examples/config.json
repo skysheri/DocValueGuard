@@ -1,0 +1,5 @@
+{
+  "limits": {"retries": 3, "timeoutSeconds": 30},
+  "features": {"cache": true},
+  "mode": "standard"
+}
