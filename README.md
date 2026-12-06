@@ -111,3 +111,9 @@ npm run check
 ```
 
 Examples are entirely fictional. The project is licensed under MIT.
+
+## Screenshot and demo
+
+![DocValueGuard in action](docs/screenshot.png)
+
+[Watch the short demo (MP4)](docs/demo.mp4). The recording uses synthetic example data.
